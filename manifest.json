@@ -1,0 +1,198 @@
+{
+  "title": "力生汉江樾1-501",
+  "albumId": "1901786576496775170",
+  "scenes": [
+    {
+      "index": 1,
+      "title": "入户",
+      "path": "/biz/1639192080395595778/panos/Rs4Ic5RU5UBpY4xo08cwF/tiles",
+      "localName": "Rs4Ic5RU5UBpY4xo08cwF.jpg",
+      "files": {
+        "pano_f.jpg": "399046",
+        "pano_b.jpg": "231824",
+        "pano_l.jpg": "207810",
+        "pano_r.jpg": "384065",
+        "pano_u.jpg": "166068",
+        "pano_d.jpg": "532985",
+        "preview.jpg": "52522",
+        "thumb.jpg": "16434"
+      }
+    },
+    {
+      "index": 2,
+      "title": "厨房",
+      "path": "/biz/1639192080395595778/panos/xVMBlRNpUFhtMclU0BYxU/tiles",
+      "localName": "xVMBlRNpUFhtMclU0BYxU.jpg",
+      "files": {
+        "pano_f.jpg": "331868",
+        "pano_b.jpg": "319089",
+        "pano_l.jpg": "596157",
+        "pano_r.jpg": "380273",
+        "pano_u.jpg": "311086",
+        "pano_d.jpg": "377928",
+        "preview.jpg": "40294",
+        "thumb.jpg": "10563"
+      }
+    },
+    {
+      "index": 3,
+      "title": "餐厅",
+      "path": "/biz/1639192080395595778/panos/1pgJpsFsE09oJZE4BhhtV/tiles",
+      "localName": "1pgJpsFsE09oJZE4BhhtV.jpg",
+      "files": {
+        "pano_f.jpg": "317987",
+        "pano_b.jpg": "356725",
+        "pano_l.jpg": "301447",
+        "pano_r.jpg": "361395",
+        "pano_u.jpg": "328483",
+        "pano_d.jpg": "414590",
+        "preview.jpg": "40572",
+        "thumb.jpg": "10170"
+      }
+    },
+    {
+      "index": 4,
+      "title": "客厅",
+      "path": "/biz/1639192080395595778/panos/VUEEJtVsxk0xVlMIdZRpg/tiles",
+      "localName": "VUEEJtVsxk0xVlMIdZRpg.jpg",
+      "files": {
+        "pano_f.jpg": "352601",
+        "pano_b.jpg": "338974",
+        "pano_l.jpg": "384517",
+        "pano_r.jpg": "389497",
+        "pano_u.jpg": "426063",
+        "pano_d.jpg": "517905",
+        "preview.jpg": "45089",
+        "thumb.jpg": "7975"
+      }
+    },
+    {
+      "index": 5,
+      "title": "过道",
+      "path": "/biz/1639192080395595778/panos/U9tk5phQwBNhQxA1sIJM9/tiles",
+      "localName": "U9tk5phQwBNhQxA1sIJM9.jpg",
+      "files": {
+        "pano_f.jpg": "349332",
+        "pano_b.jpg": "293205",
+        "pano_l.jpg": "323683",
+        "pano_r.jpg": "280710",
+        "pano_u.jpg": "256891",
+        "pano_d.jpg": "494921",
+        "preview.jpg": "43229",
+        "thumb.jpg": "10366"
+      }
+    },
+    {
+      "index": 6,
+      "title": "书房",
+      "path": "/biz/1639192080395595778/panos/hUAcEBo4A48JVoUI41s9U/tiles",
+      "localName": "hUAcEBo4A48JVoUI41s9U.jpg",
+      "files": {
+        "pano_f.jpg": "418391",
+        "pano_b.jpg": "555290",
+        "pano_l.jpg": "350057",
+        "pano_r.jpg": "297490",
+        "pano_u.jpg": "346223",
+        "pano_d.jpg": "502690",
+        "preview.jpg": "39444",
+        "thumb.jpg": "9756"
+      }
+    },
+    {
+      "index": 7,
+      "title": "阳台",
+      "path": "/biz/1639192080395595778/panos/poJlhYFQBls8dRM0A4dk1/tiles",
+      "localName": "poJlhYFQBls8dRM0A4dk1.jpg",
+      "files": {
+        "pano_f.jpg": "373316",
+        "pano_b.jpg": "461958",
+        "pano_l.jpg": "303068",
+        "pano_r.jpg": "467682",
+        "pano_u.jpg": "335757",
+        "pano_d.jpg": "461434",
+        "preview.jpg": "44628",
+        "thumb.jpg": "10750"
+      }
+    },
+    {
+      "index": 8,
+      "title": "次卧",
+      "path": "/biz/1639192080395595778/panos/kFodg1tgEcFtUJoJVM4BZ/tiles",
+      "localName": "kFodg1tgEcFtUJoJVM4BZ.jpg",
+      "files": {
+        "pano_f.jpg": "346845",
+        "pano_b.jpg": "505128",
+        "pano_l.jpg": "326542",
+        "pano_r.jpg": "229011",
+        "pano_u.jpg": "401823",
+        "pano_d.jpg": "403215",
+        "preview.jpg": "36927",
+        "thumb.jpg": "8470"
+      }
+    },
+    {
+      "index": 9,
+      "title": "客卫",
+      "path": "/biz/1639192080395595778/panos/89o40IBQ09Nsdp0FVkIcA/tiles",
+      "localName": "89o40IBQ09Nsdp0FVkIcA.jpg",
+      "files": {
+        "pano_f.jpg": "335267",
+        "pano_b.jpg": "604031",
+        "pano_l.jpg": "402579",
+        "pano_r.jpg": "300711",
+        "pano_u.jpg": "383167",
+        "pano_d.jpg": "477653",
+        "preview.jpg": "43491",
+        "thumb.jpg": "9477"
+      }
+    },
+    {
+      "index": 10,
+      "title": "客卫",
+      "path": "/biz/1639192080395595778/panos/0xYxoE4Fgc9ZMJRocdQJs/tiles",
+      "localName": "0xYxoE4Fgc9ZMJRocdQJs.jpg",
+      "files": {
+        "pano_f.jpg": "382646",
+        "pano_b.jpg": "316833",
+        "pano_l.jpg": "376727",
+        "pano_r.jpg": "206220",
+        "pano_u.jpg": "322168",
+        "pano_d.jpg": "399349",
+        "preview.jpg": "41698",
+        "thumb.jpg": "9047"
+      }
+    },
+    {
+      "index": 11,
+      "title": "主卧",
+      "path": "/biz/1639192080395595778/panos/pYJloJg5M0cc8JtMI5Zg4/tiles",
+      "localName": "pYJloJg5M0cc8JtMI5Zg4.jpg",
+      "files": {
+        "pano_f.jpg": "313096",
+        "pano_b.jpg": "330112",
+        "pano_l.jpg": "314002",
+        "pano_r.jpg": "307198",
+        "pano_u.jpg": "411927",
+        "pano_d.jpg": "412165",
+        "preview.jpg": "45249",
+        "thumb.jpg": "10081"
+      }
+    },
+    {
+      "index": 12,
+      "title": "主卫",
+      "path": "/biz/1639192080395595778/panos/5oIBgFhgc1k5QcYw5Y9sI/tiles",
+      "localName": "5oIBgFhgc1k5QcYw5Y9sI.jpg",
+      "files": {
+        "pano_f.jpg": "633377",
+        "pano_b.jpg": "895307",
+        "pano_l.jpg": "381568",
+        "pano_r.jpg": "540609",
+        "pano_u.jpg": "472882",
+        "pano_d.jpg": "536643",
+        "preview.jpg": "41183",
+        "thumb.jpg": "10271"
+      }
+    }
+  ]
+}
