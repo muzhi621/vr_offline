@@ -1,4 +1,4 @@
-# 力生汉江樾1-501 · 全景 VR 离线镜像
+# 全景VR 离线镜像
 
 原页面：`https://vr.akan.com.cn/h5/app/cgc53hz27ncy/preview?p=...`
 
